@@ -30,6 +30,6 @@
     "@playwright/test": "^1.66.1",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^0.14.1",
-    "vitest": "^4.1.11"
+    "vitest": "^5.1.2"
   }
 }
